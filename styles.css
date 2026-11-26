@@ -162,3 +162,10 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.spaces { background: var(--ink); color: var(--paper); }
+.spaces .eyebrow { color: var(--gold); }
+.spaces h2 em { color: var(--gold-2); }
+.spaces .section-intro { color: rgba(245, 237, 227, 0.72); }
+.spaces .grid article { background: var(--ink-2); border-color: rgba(245, 237, 227, 0.12); }
+.spaces .grid p, .spaces .grid small { color: rgba(245, 237, 227, 0.65); }
