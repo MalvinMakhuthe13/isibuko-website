@@ -1,11 +1,11 @@
 # Isibuko website
 
-Responsive static landing page for the Isibuko virtual try-on concept.
+Responsive landing page for Isibuko, the live virtual try-on app. The app itself lives in the `bamboo-harbor-cloud-harbor` repo; set `ISIBUKO_APP_URL` in `script.js` once it is deployed and every "Open the mirror" button links straight into it.
 
 ## Files
 - `index.html` — page structure and copy
 - `styles.css` — responsive design
-- `script.js` — mobile navigation and footer year
+- `script.js` — mobile navigation, footer year, and the two settings at the top: `ISIBUKO_APP_URL` (where the app is deployed) and `CONTACT_EMAIL` (shop enquiries)
 
 ## Deploy with Cloudflare Pages
 1. Open Cloudflare **Workers & Pages**.
